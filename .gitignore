@@ -1,0 +1,12 @@
+.venv/
+.uv-cache/
+.mcuops/
+dist/
+build/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.coverage
+policy.json
+*.uvoptx
+*.uvguix.*

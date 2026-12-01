@@ -1,0 +1,5 @@
+{
+  "project": "challenge.uvprojx",
+  "target": "STM32F103C8T6",
+  "hardware_target": "mcuops-f103-challenge"
+}

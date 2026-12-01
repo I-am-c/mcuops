@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="project_projx.xsd">
+  <SchemaVersion>2.1</SchemaVersion>
+  <Header>### uVision Project, (C) Keil Software</Header>
+  <Targets>
+    <Target>
+      <TargetName>STM32F103C8T6</TargetName>
+      <ToolsetNumber>0x4</ToolsetNumber>
+      <ToolsetName>ARM-ADS</ToolsetName>
+      <pCCUsed>5060750::V5.06 update 6 (build 750)::ARMCC</pCCUsed>
+      <uAC6>0</uAC6>
+      <TargetOption>
+        <TargetCommonOption>
+          <Device>STM32F103C8</Device>
+          <Vendor>STMicroelectronics</Vendor>
+          <PackID>Keil.STM32F1xx_DFP.1.0.5</PackID>
+          <Cpu>IRAM(0x20000000,0x5000) IROM(0x08000000,0x10000) CPUTYPE("Cortex-M3") CLOCK(8000000) ELITTLE</Cpu>
+          <OutputDirectory>.\build\</OutputDirectory>
+          <OutputName>challenge</OutputName>
+          <CreateExecutable>1</CreateExecutable>
+          <CreateHexFile>1</CreateHexFile>
+          <ListingPath>.\build\</ListingPath>
+        </TargetCommonOption>
+        <TargetArmAds>
+          <ArmAdsMisc>
+            <AdsLmap>1</AdsLmap>
+            <AdsLszi>1</AdsLszi>
+            <AdsCpuType>"Cortex-M3"</AdsCpuType>
+            <hadIROM>1</hadIROM>
+            <hadIRAM>1</hadIRAM>
+            <OnChipMemories>
+              <IRAM><Type>0</Type><StartAddress>0x20000000</StartAddress><Size>0x5000</Size></IRAM>
+              <IROM><Type>1</Type><StartAddress>0x08000000</StartAddress><Size>0x10000</Size></IROM>
+              <OCR_RVCT4><Type>1</Type><StartAddress>0x08000000</StartAddress><Size>0x10000</Size></OCR_RVCT4>
+              <OCR_RVCT9><Type>0</Type><StartAddress>0x20000000</StartAddress><Size>0x5000</Size></OCR_RVCT9>
+            </OnChipMemories>
+          </ArmAdsMisc>
+          <Cads>
+            <Optim>3</Optim>
+            <wLevel>2</wLevel>
+            <uC99>1</uC99>
+          </Cads>
+          <Aads><uClangAs>0</uClangAs></Aads>
+          <LDads>
+            <umfTarg>0</umfTarg>
+            <noStLib>1</noStLib>
+            <ScatterFile>.\challenge.sct</ScatterFile>
+            <Misc>--entry=Reset_Handler</Misc>
+          </LDads>
+        </TargetArmAds>
+      </TargetOption>
+      <Groups>
+        <Group>
+          <GroupName>Firmware</GroupName>
+          <Files>
+            <File><FileName>startup.s</FileName><FileType>2</FileType><FilePath>.\startup.s</FilePath></File>
+            <File><FileName>challenge.c</FileName><FileType>1</FileType><FilePath>.\challenge.c</FilePath></File>
+          </Files>
+        </Group>
+      </Groups>
+    </Target>
+  </Targets>
+</Project>

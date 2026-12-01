@@ -1,0 +1,4 @@
+/.mcuops/
+/build/
+*.uvguix.*
+*.uvoptx

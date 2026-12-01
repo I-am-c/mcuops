@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcuops"
+version = "0.1.0"
+description = "Reliable MCU development automation for AI agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "pyserial==3.5",
+]
+
+[project.scripts]
+mcuops = "mcuops.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,8 @@
+include .gitignore CHANGELOG.md CONTRIBUTING.md README.zh-CN.md uv.lock
+include .github/workflows/ci.yml
+recursive-include docs *.md
+recursive-include skills/mcuops *.md
+recursive-include tests *.py
+include examples/stm32f103-blink/.gitignore examples/stm32f103-blink/blink.c examples/stm32f103-blink/blink.sct examples/stm32f103-blink/blink.uvprojx examples/stm32f103-blink/mcuops.json examples/stm32f103-blink/startup.s
+include examples/stm32f103-uart/.gitignore examples/stm32f103-uart/uart.c examples/stm32f103-uart/uart.sct examples/stm32f103-uart/uart.uvprojx examples/stm32f103-uart/mcuops.json examples/stm32f103-uart/startup.s
+include examples/stm32f103-challenge/.gitignore examples/stm32f103-challenge/challenge.c examples/stm32f103-challenge/challenge.sct examples/stm32f103-challenge/challenge.uvprojx examples/stm32f103-challenge/mcuops.json examples/stm32f103-challenge/startup.s
