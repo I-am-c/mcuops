@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="title desc">
+  <title id="title">MCUOps — Build. Flash. Verify.</title>
+  <desc id="desc">MCUOps wordmark with a chip and signal-trace mark, and the three stages Build, Flash and Verify.</desc>
+
+  <defs>
+    <pattern id="gridLight" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#E8EBEF" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fadeLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="300" fill="#FFFFFF"/>
+  <rect width="1280" height="300" fill="url(#gridLight)"/>
+  <rect width="1280" height="300" fill="url(#fadeLight)"/>
+  <rect x="0.5" y="0.5" width="1279" height="299" rx="18" fill="none" stroke="#E2E6EB"/>
+
+  <!-- Mark: chip with a signal trace -->
+  <g transform="translate(72 88)">
+    <rect width="76" height="76" rx="18" fill="#15181D"/>
+    <rect x="20" y="20" width="36" height="36" rx="7" fill="none" stroke="#2DD4BF" stroke-width="2.5"/>
+    <g stroke="#2DD4BF" stroke-width="2.5" stroke-linecap="round">
+      <path d="M38 20V11M38 65v9M20 38H11M65 38h9"/>
+    </g>
+    <path d="M24 48l7-9 6 6 8-12 7 9" fill="none" stroke="#7DE8DC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="176" y="138" font-family="Segoe UI, SF Pro Text, Helvetica Neue, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.5" fill="#15181D">MCUOps</text>
+  <text x="178" y="180" font-family="Segoe UI, SF Pro Text, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="3.2" fill="#3F7F76">BUILD. FLASH. VERIFY.</text>
+  <text x="178" y="216" font-family="Segoe UI, SF Pro Text, Helvetica Neue, Arial, sans-serif" font-size="15" letter-spacing="2" fill="#8A9199">LOCAL MCU AUTOMATION FOR DEVELOPERS AND AI AGENTS</text>
+
+  <!-- Stage rail -->
+  <g font-family="Segoe UI, SF Pro Text, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.6" fill="#6B7280">
+    <path d="M880 150H1216" stroke="#D7DCE3" stroke-width="2"/>
+    <g fill="#2DD4BF">
+      <circle cx="888" cy="150" r="6"/>
+      <circle cx="1048" cy="150" r="6"/>
+      <circle cx="1208" cy="150" r="6"/>
+    </g>
+    <text x="888" y="182" text-anchor="middle">BUILD</text>
+    <text x="1048" y="182" text-anchor="middle">FLASH</text>
+    <text x="1208" y="182" text-anchor="middle">VERIFY</text>
+    <g fill="#9AA2AC" font-size="11" letter-spacing="1.2">
+      <text x="888" y="120" text-anchor="middle">KEIL UV4</text>
+      <text x="1048" y="120" text-anchor="middle">OPENOCD</text>
+      <text x="1208" y="120" text-anchor="middle">UART</text>
+    </g>
+  </g>
+</svg>
